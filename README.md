@@ -1,9 +1,3 @@
-# Welcome
-
-I'm hefty. 
-Building on Hedera. 
-Founder and CTO of SLIME. 
-
 ## 👀 What you'll find here
 
 - **Hedera native applications** - that push the boundaries of what's possible on Hedera
@@ -20,9 +14,6 @@ if (centralizedControl.detected()) {
   hefty.donateToTheCommons();
 }
 ```
-
-
-Built by SLIME with 💚
 
 **[Discord](https://discord.gg/mXZtZzc7pb) | [Twitter](https://x.com/heftysammich)**
 
