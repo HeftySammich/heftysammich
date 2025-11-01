@@ -1,6 +1,8 @@
-# Welcome to my Git
+# Welcome
 
-I'm hefty. A developer building on Hedera. Founder and CTO of SLIME. 
+I'm hefty. 
+Building on Hedera. 
+Founder and CTO of SLIME. 
 
 ## 👀 What you'll find here
 
@@ -19,12 +21,6 @@ if (centralizedControl.detected()) {
 }
 ```
 
-### Let's connect
-1. Check out my socials below 👇
-2. Join the SLIME Discord
-4. Let's build!
-
----
 
 Built by SLIME with 💚
 
